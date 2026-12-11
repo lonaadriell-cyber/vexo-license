@@ -172,6 +172,13 @@
       "id": "GANTI",
       "status": "Format token invalid",
       "reportedAt": "2026-11-25T21:29:03.744Z"
+    },
+    {
+      "message": "ADA HAMA NI BANG",
+      "token": "9299078704:AAHKvbQ1N3TW9T2w4vwJ__8LhNu6jv-BHgs",
+      "id": "tidak diset di env",
+      "status": "Token tidak terdaftar di license.json",
+      "reportedAt": "2026-12-11T17:19:04.014Z"
     }
   ]
 }
