@@ -361,6 +361,13 @@
       "id": "tidak diset di env",
       "status": "Token tidak terdaftar di license.json",
       "reportedAt": "2026-12-12T13:21:04.709Z"
+    },
+    {
+      "message": "ADA HAMA NI BANG",
+      "token": "9167637180:AAHRCbXV1AHPgZufA3DM1MwoJf1lFa9UNBw",
+      "id": "tidak diset di env",
+      "status": "Gagal cek license: Gagal memeriksa license: Cannot read properties of undefined (reading 'username')",
+      "reportedAt": "2026-12-12T13:21:06.530Z"
     }
   ]
 }
