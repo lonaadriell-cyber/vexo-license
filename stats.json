@@ -1,9 +1,14 @@
 {
   "stats": [
     {
-      "status": "on"
+      "status": "off"
     }
   ],
   "bots": [],
-  "activity": []
+  "activity": [
+    {
+      "at": "2026-12-27T06:14:52.313Z",
+      "text": "Semua bot diset OFF"
+    }
+  ]
 }
