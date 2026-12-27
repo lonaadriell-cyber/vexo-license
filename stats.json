@@ -1,13 +1,13 @@
 {
   "stats": [
     {
-      "status": "on"
+      "status": "off"
     }
   ],
   "bots": [],
   "activity": [
     {
-      "text": "Semua bot diset ON"
+      "text": "Semua bot diset OFF"
     }
   ]
 }
