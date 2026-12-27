@@ -4,13 +4,7 @@
       "status": "on"
     }
   ],
-  "bots": [
-    {
-      "hash": "5f62da141b22db56bc359cce59c7be689056a028635749278114025664618fc1",
-      "botId": 9228387919,
-      "username": "makloytimnjingbot"
-    }
-  ],
+  "bots": [],
   "activity": [
     {
       "text": "Semua bot diset ON"
