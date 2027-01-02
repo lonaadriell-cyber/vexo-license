@@ -607,6 +607,14 @@
       "username": "makloytimnjingbot",
       "addedAt": "2027-01-02T09:05:40.542Z",
       "addedBy": "1631817219"
+    },
+    {
+      "hash": "0136931480e2bd5ec04f5f06c3a672cdd1788f2f9ddb3904dd9eace620291ff2",
+      "status": true,
+      "botId": "9047147604",
+      "username": "botrasukapisbot",
+      "addedAt": "2027-01-02T10:32:06.432Z",
+      "addedBy": "1631817219"
     }
   ]
 }
