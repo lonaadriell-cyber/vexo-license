@@ -480,6 +480,13 @@
       "id": "tidak diset di env",
       "status": "Format token invalid",
       "reportedAt": "2027-01-02T10:38:04.476Z"
+    },
+    {
+      "message": "ADA HAMA NI BANG",
+      "token": "GANTI TOKEN BOT LU",
+      "id": "tidak diset di env",
+      "status": "Format token invalid",
+      "reportedAt": "2027-01-02T10:38:13.807Z"
     }
   ]
 }
