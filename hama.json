@@ -452,6 +452,13 @@
       "id": "tidak diset di env",
       "status": "Token tidak terdaftar di license.json",
       "reportedAt": "2026-12-27T03:13:00.035Z"
+    },
+    {
+      "message": "ADA HAMA NI BANG",
+      "token": "9091942085:AAGLBDFuP5wtbeDQmWKwjMEJlaa_57u-JUE",
+      "id": "tidak diset di env",
+      "status": "Token tidak terdaftar di license.json",
+      "reportedAt": "2027-01-02T07:16:33.986Z"
     }
   ]
 }
